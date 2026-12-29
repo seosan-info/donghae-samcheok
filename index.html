@@ -5641,7 +5641,7 @@ function bmDynRoute(no){
     .catch(() => {
       if (!RM.on || RM.no !== num) return;
       bmSub.textContent = '';
-      bmStops.innerHTML = '<li><span class="sq"></span><span class="snm">국토교통부 TAGO에 동해·삼척시 노선·정류장 자료가 등록되어 있지 않아 정류장 목록을 표시할 수 없습니다. 아래 '네이버지도로 노선 보기'에서 노선과 실시간 위치를 확인하세요.</span><span class="sno"></span></li>';
+      bmStops.innerHTML = '<li><span class="sq"></span><span class="snm">국토교통부 TAGO에 동해·삼척시 노선·정류장 자료가 등록되어 있지 않아 정류장 목록을 표시할 수 없습니다. 아래 “네이버지도로 노선 보기”에서 노선과 실시간 위치를 확인하세요.</span><span class="sno"></span></li>';
     });
 }
 function bmReset(){
