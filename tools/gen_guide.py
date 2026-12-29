@@ -1846,11 +1846,11 @@ def _routes_sections(bus):
 def build_bus_page(site: Site, tabs: list):
     path = "guide/bus/"
     secs = _routes_sections(site.bus) + routes_json_sections(site.routes_json)
-    title = f"{site.label} 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | {site.label} 생활정보"
-    desc = (f"{site.label} 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. "
-            f"버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.")
+    title = f"{site.label} 버스 시간표 — 시내버스 노선·정류장·첫차 막차 | {site.label} 생활정보"
+    desc = (f"{site.label} 시내버스 노선과 경유 정류장, 첫차·막차를 정리했습니다. "
+            f"실시간 도착은 동해시대중교통정보·삼척 버스정보시스템에서 확인하세요. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.")
     h1 = f"{site.label} 버스노선표 — 시내버스·시외버스 시간표"
-    lead = f"{site.label}에서 타는 시내버스 노선과 정류장, 시외·고속버스 시간표입니다. 노선·경유지·첫차·막차·요금을 표로 정리했습니다."
+    lead = f"{site.label}에서 타는 시내버스 노선과 경유 정류장, 첫차·막차를 표로 정리했습니다. 시외·고속버스 시간표는 사이트의 버스노선표에서, 실시간 도착은 동해시대중교통정보·삼척 버스정보시스템에서 확인하세요."
     body = []
     for t, note, html in secs:
         body.append(f"<h2>{esc(t)}</h2>")
