@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seosan-info.github.io/donghae-samcheok/sitemap.xml
+Sitemap: https://today-local.com/donghae-samcheok/sitemap.xml
